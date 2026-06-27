@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bruno Damascena | Portfólio</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho fixo com menu de navegação por âncoras -->
+  <header class="cabecalho">
+    <div class="logo">Bruno Damascena</div>
+
+    <!-- Botão hambúrguer exibido apenas em telas pequenas (controlado via JS) -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">&#9776;</button>
+
+    <nav class="menu" id="menuPrincipal">
+      <a href="#sobre" class="link-menu">Sobre mim</a>
+      <a href="#formacao" class="link-menu">Formação</a>
+      <a href="#portfolio" class="link-menu">Portfólio</a>
+      <a href="#contato" class="link-menu">Contato</a>
+      <button id="alternarTema" class="botao-tema" title="Alternar tema claro/escuro">🌙</button>
+    </nav>
+  </header>
+
+  <!-- Seção: Sobre mim -->
+  <section id="sobre" class="secao destaque">
+    <div class="container">
+      <div class="sobre-conteudo">
+        <img src="imagens/bruno_perfil.png" alt="Foto de Bruno Damascena" class="foto-perfil">
+        <div>
+          <h1>Olá, eu sou o Bruno Damascena</h1>
+          <p class="subtitulo">Advogado · Desenvolvedor em formação · Especialista em Proteção de Dados</p>
+          <p>
+            Bacharel em Direito com atuação na OAB/AL, especialista em LGPD (FGV + EXIN) e atualmente cursando Análise e Desenvolvimento de Sistemas na UNINTER. Estou em transição para o desenvolvimento de software com foco em back-end Java e Spring Boot, unindo minha base jurídica à tecnologia para atuar em projetos de compliance, lawtechs e sistemas para setores regulados.
+          </p>
+          <p>
+            <strong>Hobbies:</strong> leitura sobre tecnologia, video games, desenvolvimento back-end e livros de fantasia medieval. 
+          </p>
+          <a href="#contato" class="botao-cta">Fale comigo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção: Formação -->
+  <section id="formacao" class="secao">
+    <div class="container">
+      <h2>Formação</h2>
+
+      <div class="cartao">
+        <h3>Análise e Desenvolvimento de Sistemas</h3>
+        <p class="data">UNINTER — Centro Universitário | Em andamento</p>
+        <p>Curso superior de tecnologia com foco em desenvolvimento de software, banco de dados e
+          fundamentos de programação web.</p>
+      </div>
+
+      <div class="cartao">
+        <h3>Direito</h3>
+        <p class="data">SEUNE | Sociedade de Ensino Universitário do Nordeste</p>
+        <p> Formação em Direito lato sensu e Especialização em Proteção de dados com Certificação EXIN e FGV </p>
+      </div>
+
+      <div class="cartao">
+        <h3>Java COMPLETO: Programação Orientada a Objetos + Projetos</h3>
+        <p class="data">Estudo autodidata e Udemy · Prof. Nelio Alves · 54h · 2026</p>
+        <p>Tecnologias e conceitos trabalhados: Java · Spring Boot · JPA/Hibernate · Spring Data JPA · Spring Data MongoDB · JDBC · Maven · Git/GitHub · Programação Funcional (Lambda, Stream API) · Generics · UML</p>
+      </div>
+
+      <h3 class="subtitulo-secao">Idiomas</h3>
+      <ul class="lista-idiomas">
+        <li>Português — Nativo</li>
+        <li>Inglês — Intermediário (leitura técnica)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Seção: Portfólio -->
+  <section id="portfolio" class="secao destaque">
+    <div class="container">
+      <h2>Portfólio</h2>
+      <div class="grade-portfolio">
+
+        <article class="cartao-projeto">
+          <h3>Leitura de Dados de Funcionários</h3>
+          <p>Aplicação em Java que realiza a leitura e filtragem de dados de funcionários por faixa salarial,
+            utilizando Streams da API do Java.</p>
+          <a href="https://github.com/Damascenabr/EmployeeSalaryFilter" target="_blank" rel="noopener">Ver repositório no GitHub</a>
+        </article>
+
+        <article class="cartao-projeto">
+          <h3>Portfólio Pessoal (este site)</h3>
+          <p>Site pessoal desenvolvido com HTML5, CSS3 e JavaScript puro, sem frameworks, como atividade
+            prática da disciplina de Fundamentos da Programação Web.</p>
+          <a href="https://github.com/" target="_blank" rel="noopener">Ver repositório no GitHub</a>
+        </article>
+
+        <article class="cartao-projeto">
+          <h3>Exercícios de Lógica de Programação</h3>
+          <p>Coletânea de exercícios resolvidos durante os estudos de lógica e estrutura de dados.</p>
+          <a href="https://github.com/Damascenabr" target="_blank" rel="noopener">Ver repositório no GitHub</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção: Contato -->
+  <section id="contato" class="secao">
+    <div class="container">
+      <h2>Contato</h2>
+      <p>Preencha o formulário abaixo para enviar uma mensagem. Todos os campos são obrigatórios.</p>
+
+      <form id="formContato" class="formulario" novalidate>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+        <span class="erro" id="erroNome"></span>
+
+        <label for="email">E-mail</label>
+        <input type="text" id="email" name="email" placeholder="seuemail@dominio.com">
+        <span class="erro" id="erroEmail"></span>
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem"></textarea>
+        <span class="erro" id="erroMensagem"></span>
+
+        <button type="submit" class="botao-cta">Enviar mensagem</button>
+      </form>
+
+      <!-- Caixa de confirmação exibida via JavaScript após envio simulado -->
+      <div id="caixaConfirmacao" class="caixa-confirmacao oculto">
+        Mensagem enviada com sucesso!
+      </div>
+    </div>
+  </section>
+
+  <footer class="rodape">
+    <p>&copy; 2026 Bruno Damascena. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
